@@ -25,3 +25,7 @@ variable "subnet1cidr" {
 variable "subnet2cidr" {
   default = "10.0.2.0/24"
 }
+
+variable "account-name" {
+  default = "TEST"
+}
